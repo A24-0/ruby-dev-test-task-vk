@@ -1,7 +1,7 @@
 Rails.application.routes.draw do
   get "up" => "rails/health#show", as: :rails_health_check
 
-  resources :students, only: [:create], path: "/students"
+  resources :students, only: [ :create ], path: "/students"
   delete "/students/:user_id", to: "students#destroy"
 
   get "/schools/:school_id/classes", to: "school_classes#index"

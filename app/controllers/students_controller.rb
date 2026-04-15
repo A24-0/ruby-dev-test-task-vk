@@ -1,5 +1,5 @@
 class StudentsController < ApplicationController
-  before_action :authenticate_bearer_token!, only: [:destroy]
+  before_action :authenticate_bearer_token!, only: [ :destroy ]
 
   def create
     student = Student.new(student_create_params)
